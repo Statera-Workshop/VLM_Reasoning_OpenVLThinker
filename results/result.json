@@ -1,0 +1,17 @@
+{
+ "name": "vlm_p4_openvlthinker",
+ "group": "VLM_A",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "stable, accuracy above chance",
+ "metric": "accuracy (synthetic Sort-of-CLEVR, 200 questions)",
+ "value": 0.8,
+ "chance": 0.35,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.348,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-25 16:02",
+ "notes": "OpenVLThinker 7B (Deng et al. 2025); weights ydeng9/OpenVLThinker-7B; shape 1.000, relation 0.600; parsable replies 200/200; seed 777"
+}
